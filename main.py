@@ -2,7 +2,11 @@
 
 from pathlib import Path
 
-ENTRY = "★★★★☆ The park was fun, lots of smells and other dogs, would go again."
+ENTRY = (
+    "★★☆☆☆ The vet: smelled like 400 terrified dogs, stole my blood, "
+    "inspected my butt, then bribed me with one treat. "
+    "Would not recommend. Will return."
+)
 
 
 def main(output_path: Path = Path("/output/entry.txt")) -> None:
